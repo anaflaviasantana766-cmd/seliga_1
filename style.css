@@ -1,0 +1,409 @@
+.emailify-template {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+    background-color: #ffffff;
+    overflow: hidden;
+}
+
+.emailify-template .logo-text-right-row {
+    display: flex;
+    height: 48px;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 24px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    background-color: #004d8f;
+}
+
+.emailify-template .column-for-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 8px;
+    position: relative;
+    flex: 1;
+    flex-grow: 1;
+    margin-top: -3.00px;
+    margin-bottom: -3.00px;
+}
+
+.emailify-template .LOGO-LEITURA-AZUL {
+    position: relative;
+    width: 78px;
+    height: 22px;
+    aspect-ratio: 3.61;
+    object-fit: cover;
+}
+
+.emailify-template .div {
+    height: 32px;
+    margin-top: -8.00px;
+    margin-bottom: -8.00px;
+    position: relative;
+    flex: 1;
+    flex-grow: 1;
+}
+
+.emailify-template .title-text-button {
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    height: 403px;
+    background-image: url(./img/title-text-button-row-for-content-columns.png);
+    background-size: cover;
+    background-position: 50% 50%;
+}
+
+.emailify-template .rectangle {
+    position: relative;
+    width: 600px;
+    height: 1505px;
+}
+
+.emailify-template .overlap {
+    position: relative;
+    width: 621px;
+    height: 1654px;
+    top: -1px;
+    left: -8px;
+}
+
+.emailify-template .img {
+    position: absolute;
+    width: 600px;
+    height: 1654px;
+    top: 0;
+    left: 8px;
+}
+
+.emailify-template .rectangle-2 {
+    position: absolute;
+    width: 621px;
+    height: 796px;
+    top: 0;
+    left: 0;
+    border-radius: 0px 0px 100px 100px;
+    background: linear-gradient(
+        180deg,
+        rgba(1, 1, 11, 1) 75%,
+        rgba(23, 33, 17, 0.1) 93%
+    );
+}
+
+.emailify-template .conhe-a-a-trilogia {
+    position: absolute;
+    width: 477px;
+    top: 68px;
+    left: 83px;
+    font-family: "Inter-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 24px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.emailify-template .text-wrapper {
+    position: absolute;
+    width: 519px;
+    top: 141px;
+    left: 62px;
+    font-family: "Inter-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 14px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.emailify-template .mist-rio-romance {
+    position: absolute;
+    width: 519px;
+    top: 178px;
+    left: 70px;
+    font-family: "undefined-Regular", Helvetica;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.emailify-template .element {
+    position: absolute;
+    width: 224px;
+    height: 336px;
+    top: 703px;
+    left: 16px;
+    aspect-ratio: 0.67;
+    object-fit: cover;
+}
+
+.emailify-template .rectangle-3 {
+    position: absolute;
+    width: 138px;
+    height: 31px;
+    top: 916px;
+    left: 238px;
+    background-color: #ff9d00;
+    border-radius: 32px;
+}
+
+.emailify-template .purpurea-a-trama-do {
+    position: absolute;
+    width: 353px;
+    top: 774px;
+    left: 238px;
+    font-family: "Poppins-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.emailify-template .text-wrapper-2 {
+    position: absolute;
+    width: 353px;
+    top: 1005px;
+    left: 236px;
+    font-family: "Poppins-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.emailify-template .text-wrapper-3 {
+    position: absolute;
+    width: 353px;
+    top: 919px;
+    left: 263px;
+    font-family: "Poppins-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.emailify-template .por-adalyn-grace {
+    position: absolute;
+    width: 288px;
+    top: 805px;
+    left: 240px;
+    font-family: "Poppins-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 10px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.emailify-template .span {
+    font-family: "Poppins-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 10px;
+    letter-spacing: 0;
+}
+
+.emailify-template .text-wrapper-4 {
+    text-decoration: underline;
+}
+
+.emailify-template .tradu-o-numero-de-p {
+    position: absolute;
+    width: 259px;
+    top: 828px;
+    left: 240px;
+    font-family: "Poppins-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 10px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.emailify-template .leia-tambem {
+    position: absolute;
+    width: 514px;
+    height: 363px;
+    top: 1118px;
+    left: 94px;
+}
+
+.emailify-template .resenhado {
+    position: absolute;
+    width: 459px;
+    height: 110px;
+    top: 253px;
+    left: 57px;
+}
+
+.emailify-template .overlap-group {
+    position: relative;
+    width: 457px;
+    height: 110px;
+}
+
+.emailify-template .rectangle-4 {
+    position: absolute;
+    width: 344px;
+    height: 79px;
+    top: 0;
+    left: 0;
+    background-color: #000000b5;
+    border-radius: 32px;
+}
+
+.emailify-template .ativo {
+    position: absolute;
+    width: 61px;
+    height: 64px;
+    top: 8px;
+    left: 50px;
+    aspect-ratio: 0.95;
+    object-fit: cover;
+}
+
+.emailify-template .resenhado-por-maisa {
+    position: absolute;
+    width: 327px;
+    top: 27px;
+    left: 130px;
+    font-family: "Poppins-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.emailify-template .indicao {
+    position: absolute;
+    width: 460px;
+    height: 238px;
+    top: 0;
+    left: 0;
+}
+
+.emailify-template .overlap-2 {
+    position: relative;
+    width: 458px;
+    height: 238px;
+    background-color: #000000b5;
+    border-radius: 32px;
+}
+
+.emailify-template .gostou-dos-livros-e {
+    position: absolute;
+    width: 344px;
+    top: 19px;
+    left: 57px;
+    font-family: "Poppins-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 12px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.emailify-template .image {
+    width: 96px;
+    height: 177px;
+    top: 42px;
+    left: 59px;
+    aspect-ratio: 0.54;
+    position: absolute;
+    object-fit: cover;
+}
+
+.emailify-template .image-2 {
+    width: 95px;
+    height: 177px;
+    top: 42px;
+    left: 169px;
+    aspect-ratio: 0.54;
+    position: absolute;
+    object-fit: cover;
+}
+
+.emailify-template .image-3 {
+    width: 97px;
+    height: 176px;
+    top: 43px;
+    left: 282px;
+    aspect-ratio: 0.55;
+    position: absolute;
+    object-fit: cover;
+}
+
+.emailify-template .shopping-cart {
+    position: absolute;
+    width: 24px;
+    height: 23px;
+    top: 920px;
+    left: 334px;
+    background-image: url(./img/union.svg);
+    background-size: 100% 100%;
+}
+
+.emailify-template .wrapper-for-multiple {
+    display: flex;
+    flex-direction: column;
+    width: 611px;
+    height: 148px;
+    align-items: center;
+    padding: 0px 32px 30px;
+    position: relative;
+    margin-right: -11.00px;
+    background-color: #004d8f;
+    overflow: hidden;
+}
+
+.emailify-template .row-for-content {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 24px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    margin-bottom: -30.00px;
+    background-color: #004d8f;
+    border-radius: 8px 8px 0px 0px;
+    overflow: hidden;
+}
+
+.emailify-template .ativo-wrapper {
+    display: flex;
+    flex-direction: column;
+    height: 118px;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 8px;
+    position: relative;
+    flex: 1;
+    flex-grow: 1;
+}
+
+.emailify-template .ativo-x {
+    position: relative;
+    width: 254px;
+    height: 38px;
+    aspect-ratio: 6.7;
+    object-fit: cover;
+}
