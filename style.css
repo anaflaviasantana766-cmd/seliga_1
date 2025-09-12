@@ -8,15 +8,15 @@
 }
 
 .emailify-template .logo-text-right-row {
-exibição: flex;
-altura: 48px;
-alinhamento de itens: esquerda;
-espaço: 16px;
-preenchimento: 16px 48px;
-posição: relativa;
-alinhamento próprio: esticado;
-largura: 100%;
-cor de fundo: #004d8f;
+display: flex;
+height: 48px;
+item-align: left;
+space: 16px;
+padding: 16px 48px;
+position: relative;
+self-align: stretched;
+width: 100%;
+background-color: #004d8f;
 }
 
 .emailify-template .column-for-content {
